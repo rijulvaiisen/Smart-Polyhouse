@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="920" viewBox="0 0 1240 920" role="img" aria-labelledby="title desc"><title id="title">Smart Polyhouse architecture and ESP32 signal wiring</title><desc id="desc">DHT22 GPIO4, soil sensor GPIO34, LDR GPIO35, ultrasonic GPIO26 and 32, OLED 21 and 22, active low relays 25 27 and 33. Optional disabled Firebase path to read-only dashboard snapshot.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#77C79B"/></marker></defs>
+<rect x="0" y="0" width="1240" height="920" rx="0" fill="#101A18" stroke="#101A18" stroke-width="1.6"/>
+<text x="42" y="50" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#80CFA2" text-anchor="start">SMART POLYHOUSE  /  SYSTEM MAP</text>
+<text x="42" y="87" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#E6F1E7" text-anchor="start">ESP32 signal wiring &amp; data flow</text>
+<text x="42" y="118" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#A9C9B4" text-anchor="start">Reconstructed from the prototype firmware • power wiring and voltages must be verified</text>
+<text x="45" y="163" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#80CFA2" text-anchor="start">INPUTS  ·  SENSORS</text>
+<text x="465" y="163" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#80CFA2" text-anchor="start">CONTROLLER</text>
+<text x="875" y="163" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#80CFA2" text-anchor="start">OUTPUTS</text>
+<rect x="45" y="188" width="315" height="63" rx="15" fill="#202F2B" stroke="#345044" stroke-width="1.6"/>
+<text x="60" y="212" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#E6F1E7" text-anchor="start">DHT22</text>
+<text x="60" y="233" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#A9C9B4" text-anchor="start">DATA → GPIO 4</text>
+<path d="M360 219 H465 V219" fill="none" stroke="#77C79B" stroke-width="2.1" marker-end="url(#arrow)"/>
+<rect x="45" y="267" width="315" height="63" rx="15" fill="#202F2B" stroke="#345044" stroke-width="1.6"/>
+<text x="60" y="291" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#E6F1E7" text-anchor="start">Soil moisture</text>
+<text x="60" y="312" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#A9C9B4" text-anchor="start">AO → GPIO 34</text>
+<path d="M360 298 H465 V298" fill="none" stroke="#77C79B" stroke-width="2.1" marker-end="url(#arrow)"/>
+<rect x="45" y="346" width="315" height="63" rx="15" fill="#202F2B" stroke="#345044" stroke-width="1.6"/>
+<text x="60" y="370" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#E6F1E7" text-anchor="start">Light sensor (LDR)</text>
+<text x="60" y="391" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#A9C9B4" text-anchor="start">DO → GPIO 35</text>
+<path d="M360 377 H465 V377" fill="none" stroke="#77C79B" stroke-width="2.1" marker-end="url(#arrow)"/>
+<rect x="45" y="425" width="315" height="63" rx="15" fill="#202F2B" stroke="#345044" stroke-width="1.6"/>
+<text x="60" y="449" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#E6F1E7" text-anchor="start">Ultrasonic module</text>
+<text x="60" y="470" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#A9C9B4" text-anchor="start">TRIG 26 • ECHO 32*</text>
+<path d="M360 456 H465 V456" fill="none" stroke="#77C79B" stroke-width="2.1" marker-end="url(#arrow)"/>
+<rect x="465" y="188" width="310" height="377" rx="18" fill="#173C32" stroke="#77C79B" stroke-width="1.6"/>
+<text x="620" y="236" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#E6F1E7" text-anchor="middle">ESP32</text>
+<text x="620" y="263" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#ADE3C1" text-anchor="middle">Development board</text>
+<text x="488" y="306" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#77C79B" text-anchor="start">01</text>
+<text x="526" y="306" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#E6F1E7" text-anchor="start">Read environmental sensors</text>
+<text x="488" y="355" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#77C79B" text-anchor="start">02</text>
+<text x="526" y="355" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#E6F1E7" text-anchor="start">Estimate tank fill level</text>
+<text x="488" y="404" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#77C79B" text-anchor="start">03</text>
+<text x="526" y="404" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#E6F1E7" text-anchor="start">Apply prototype control rules</text>
+<text x="488" y="453" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#77C79B" text-anchor="start">04</text>
+<text x="526" y="453" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#E6F1E7" text-anchor="start">Publish status / show OLED</text>
+<text x="620" y="531" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#E9BA7F" text-anchor="middle">Sensor-first / relays off by default</text>
+<path d="M775 219 H875 V219" fill="none" stroke="#77C79B" stroke-width="2.1" marker-end="url(#arrow)"/>
+<rect x="875" y="188" width="320" height="63" rx="15" fill="#202F2B" stroke="#345044" stroke-width="1.6"/>
+<text x="890" y="212" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#E6F1E7" text-anchor="start">SSD1306 OLED</text>
+<text x="890" y="233" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#A9C9B4" text-anchor="start">I²C SDA 21 • SCL 22</text>
+<path d="M775 298 H875 V298" fill="none" stroke="#77C79B" stroke-width="2.1" marker-end="url(#arrow)"/>
+<rect x="875" y="267" width="320" height="63" rx="15" fill="#202F2B" stroke="#345044" stroke-width="1.6"/>
+<text x="890" y="291" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#E6F1E7" text-anchor="start">Fan relay</text>
+<text x="890" y="312" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#A9C9B4" text-anchor="start">GPIO 25</text>
+<path d="M775 377 H875 V377" fill="none" stroke="#77C79B" stroke-width="2.1" marker-end="url(#arrow)"/>
+<rect x="875" y="346" width="320" height="63" rx="15" fill="#202F2B" stroke="#345044" stroke-width="1.6"/>
+<text x="890" y="370" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#E6F1E7" text-anchor="start">Pump relay</text>
+<text x="890" y="391" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#A9C9B4" text-anchor="start">GPIO 27</text>
+<path d="M775 456 H875 V456" fill="none" stroke="#77C79B" stroke-width="2.1" marker-end="url(#arrow)"/>
+<rect x="875" y="425" width="320" height="63" rx="15" fill="#202F2B" stroke="#345044" stroke-width="1.6"/>
+<text x="890" y="449" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#E6F1E7" text-anchor="start">Light relay</text>
+<text x="890" y="470" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#A9C9B4" text-anchor="start">GPIO 33</text>
+<text x="886" y="523" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#A9C9B4" text-anchor="start">Active LOW relay inputs</text>
+<text x="42" y="610" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#80CFA2" text-anchor="start">DATA FLOW  ·  OPTIONAL CLOUD PATH</text>
+<rect x="45" y="634" width="315" height="72" rx="15" fill="#202F2B" stroke="#345044" stroke-width="1.6"/>
+<text x="60" y="658" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#E6F1E7" text-anchor="start">ESP32 readings</text>
+<text x="60" y="679" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#A9C9B4" text-anchor="start">Sensor data + relay status</text>
+<rect x="465" y="634" width="310" height="72" rx="15" fill="#202F2B" stroke="#345044" stroke-width="1.6"/>
+<text x="480" y="658" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#E6F1E7" text-anchor="start">Firebase RTDB (prototype)</text>
+<text x="480" y="679" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#A9C9B4" text-anchor="start">REST adapter · disabled by default</text>
+<rect x="875" y="634" width="320" height="72" rx="15" fill="#202F2B" stroke="#345044" stroke-width="1.6"/>
+<text x="890" y="658" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#E6F1E7" text-anchor="start">Portfolio dashboard</text>
+<text x="890" y="679" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#A9C9B4" text-anchor="start">Synthetic demo / local JSON snapshot</text>
+<path d="M360 670 H465 V670" fill="none" stroke="#77C79B" stroke-width="2.1" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<path d="M775 670 H875 V670" fill="none" stroke="#77C79B" stroke-width="2.1" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<text x="42" y="743" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#E9BA7F" text-anchor="start">* SAFETY &amp; CALIBRATION</text>
+<text x="42" y="772" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#C6D5C9" text-anchor="start">• Use a level shifter/divider for a 5 V ultrasonic ECHO; never feed 5 V into ESP32 GPIO.</text>
+<text x="42" y="804" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#C6D5C9" text-anchor="start">• Use 3.3 V-compatible sensor signals and correctly rated relay drivers. Do not wire mains loads.</text>
+<text x="42" y="836" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#C6D5C9" text-anchor="start">• Soil ADC is raw (not %). Irrigation remains disabled until calibration and independent cutoff checks.</text>
+</svg>

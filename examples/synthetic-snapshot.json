@@ -1,0 +1,21 @@
+{
+  "sensorData": {
+    "temperature": 25.7,
+    "humidity": 68,
+    "soilMoisture": 1432,
+    "soilPercent": 67,
+    "tankPercent": 72,
+    "lightDark": false
+  },
+  "relayStatus": {"fan": false, "pump": false, "light": false},
+  "tankCapacityLiters": 200,
+  "waterUsage": {
+    "2026-08-07": {"liters": 14.2},
+    "2026-08-08": {"liters": 17.5},
+    "2026-08-09": {"liters": 12.4},
+    "2026-08-10": {"liters": 15.6},
+    "2026-08-11": {"liters": 19.3},
+    "2026-08-12": {"liters": 16.8},
+    "2026-08-13": {"liters": 18.1}
+  }
+}
