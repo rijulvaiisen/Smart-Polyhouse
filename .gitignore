@@ -1,0 +1,12 @@
+# Local credentials and Arduino build output
+config.h
+.env
+.env.*
+*.pem
+*.key
+*serviceAccount*.json
+build/
+.pio/
+*.bin
+*.hex
+.DS_Store
